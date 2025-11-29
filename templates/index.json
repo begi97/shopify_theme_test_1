@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "featurued-collection": {
+      "type": "featured-collection",
+      "settings": {
+        "featured_collection": "all"
+      }
+    }
+  },
+  "order": ["featurued-collection"]
+}
